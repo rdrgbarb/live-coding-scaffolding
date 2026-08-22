@@ -12,7 +12,7 @@ A minimal **Java 21** + **Maven** project to practice live coding with a fast fe
 - Maven Surefire Plugin `3.5.4` (runs unit tests)
 
 ## Project Structure
-```
+```text
 src/
 ├─ main/
 │  ├─ java/
@@ -37,6 +37,27 @@ src/
 - Maven 3.9+ (recommended)
 - IntelliJ IDEA (optional, recommended for interviews)
 
+## Start a New Coding Session
+
+This repository can be used as a template for practice sessions or real live coding interviews.
+
+1. Click **Use this template → Create a new repository**
+2. Give the repository a name, such as `live-coding-olx` or `practice-maps-and-lists`
+3. Clone it and open it in IntelliJ IDEA:
+
+```bash
+git clone <new-repository-url>
+cd <new-repository>
+```
+
+Run the tests to make sure everything is ready:
+
+```bash
+mvn test
+```
+
+Then start coding in `Solution` and add tests in `SolutionTest`.
+
 ## How to Run
 
 ### Run unit tests
@@ -46,7 +67,7 @@ mvn test
 
 Test reports are generated under:
 
-```
+```text
 target/surefire-reports
 ```
 
