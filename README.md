@@ -42,7 +42,7 @@ src/
 This repository can be used as a template for practice sessions or real live coding interviews.
 
 1. Click **Use this template → Create a new repository**
-2. Give the repository a name, such as `live-coding-olx` or `practice-maps-and-lists`
+2. Give the repository a name, such as `live-coding-acme-inc` or `practice-maps-and-lists`
 3. Clone it and open it in IntelliJ IDEA:
 
 ```bash
